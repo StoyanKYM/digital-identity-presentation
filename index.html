@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Identity & IAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=JetBrains+Mono:wght@300..600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div><div class="grid"></div><div class="dots"></div><div class="beam2"></div><div class="beam"></div></div>
+
+<div class="stage">
+<div class="deck" id="deck">
+  <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+  <div class="chrome top"><div class="brand"><i data-lucide="fingerprint"></i>Digital Identity · IAM</div><div id="partLabel">Introduction</div></div>
+  <div class="chrome bottom"><div id="counter">01 / 23</div><div class="progress"><span id="bar"></span></div>
+    <div class="navbtns"><button id="prev" aria-label="Previous slide"><i data-lucide="arrow-left"></i></button><button id="next" aria-label="Next slide"><i data-lucide="arrow-right"></i></button><button id="fs" aria-label="Fullscreen"><i data-lucide="maximize"></i></button></div></div>
+
+  <!-- ============ 01 · INTRODUCTION ============ -->
+  <section class="slide" data-part="Introduction">
+    <div class="s1">
+      <div>
+        <div class="kicker r"><span class="dot"></span>Identity &amp; Access Management</div>
+        <h1 class="hero-title r">Digital<br><em>Identity</em></h1>
+        <div class="hero-sub r">Identity is the new perimeter.</div>
+        <div class="agenda">
+          <div class="card r"><span class="num">PART 0</span><b>Digital Identity &amp; Cybersecurity Basics</b></div>
+          <div class="card r"><span class="num">PART 1</span><b>The Lifecycle of Digital Identity</b></div>
+          <div class="card r"><span class="num">PART 2</span><b>Keeping Systems in Sync</b></div>
+          <div class="card r"><span class="num">PART 3</span><b>Other Important Concepts &amp; Ways to Protect</b></div>
+        </div>
+        <div class="byline r"><span class="bar"></span><span class="lbl">Presentation by:</span><b>Stoyan Kyumyurdjiev</b></div>
+      </div>
+      <div class="orbit r">
+        <div class="ring r3"></div><div class="ring r2"></div><div class="ring r1"></div>
+        <div class="orb-core"><i data-lucide="fingerprint"></i></div>
+        <div class="sat" style="left:50%;top:19%"><div class="ico sm"><i data-lucide="mail"></i></div></div>
+        <div class="sat" style="left:80%;top:38%"><div class="ico sm"><i data-lucide="cloud"></i></div></div>
+        <div class="sat" style="left:72%;top:74%"><div class="ico sm"><i data-lucide="laptop"></i></div></div>
+        <div class="sat" style="left:28%;top:74%"><div class="ico sm"><i data-lucide="smartphone"></i></div></div>
+        <div class="sat" style="left:20%;top:38%"><div class="ico sm"><i data-lucide="database"></i></div></div>
+        <div class="sat" style="left:96%;top:56%"><div class="ico sm acc"><i data-lucide="shield-check"></i></div></div>
+        <div class="sat" style="left:6%;top:60%"><div class="ico sm acc"><i data-lucide="key-round"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 · PART 0 ============ -->
+  <section class="slide" data-part="Part 0 · Basics">
+    <div class="divider">
+      <div>
+        <div class="kicker r"><span class="dot"></span>Part</div>
+        <div class="pnum r">0</div>
+        <h2 class="ptitle r">Digital Identity &amp; Cybersecurity <em>Basics</em></h2>
+        <div class="plist">
+          <div class="r"><span class="n">01</span>What is Digital Identity?</div>
+          <div class="r"><span class="n">02</span>The Triple AAA</div>
+          <div class="r"><span class="n">03</span>Identity &amp; Access Management (IAM)</div>
+        </div>
+      </div>
+      <div class="card dg r"><div class="lbl">Part 0 · map</div><div class="mmd" data-diagram="p0"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 03 · WHAT IS DIGITAL IDENTITY ============ -->
+  <section class="slide" data-part="Part 0 · Basics">
+    <div class="kicker r"><span class="dot"></span>Part 0<span class="sep"></span>Basics</div>
+    <h2 class="title r">What is Digital <em>Identity</em>?</h2>
+    <div class="lead r">Your digital passport: for people, devices &amp; apps.</div>
+    <div class="content">
+      <div class="eq">
+        <div class="card r"><div class="ico lg"><i data-lucide="at-sign"></i></div><h3>Identifiers</h3><div class="q">“Who do you claim to be?”</div>
+          <div class="chips"><span class="chip">username</span><span class="chip">email</span><span class="chip">employee ID</span><span class="chip">client ID</span></div></div>
+        <div class="op r">+</div>
+        <div class="card r"><div class="ico lg"><i data-lucide="key-round"></i></div><h3>Credentials</h3><div class="q">“Prove it.”</div>
+          <div class="chips"><span class="chip">password</span><span class="chip">biometrics</span><span class="chip">hardware key</span><span class="chip">certificate</span></div></div>
+        <div class="op r">+</div>
+        <div class="card r"><div class="ico lg"><i data-lucide="tags"></i></div><h3>Attributes</h3><div class="q">“What is your context?”</div>
+          <div class="chips"><span class="chip">role</span><span class="chip">department</span><span class="chip">device</span><span class="chip">location</span><span class="chip">behaviour</span></div></div>
+        <div class="op r">=</div>
+        <div class="idcard r">
+          <div class="top"><span class="lbl">Digital ID</span><i data-lucide="nfc" style="color:var(--faint)"></i></div>
+          <div class="row" style="margin-top:22px;gap:18px;align-items:flex-start">
+            <div class="avatar"><i data-lucide="user-round"></i></div>
+            <div class="lines"><b>Ivan Ivanov</b><span>ivan@corp.com</span><span>Accountant · Finance</span></div>
+          </div>
+          <div class="barcode"></div>
+          <div class="row" style="justify-content:space-between;margin-top:14px"><span class="lbl">#1234</span><i data-lucide="fingerprint" style="color:var(--accent);width:26px;height:26px"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 · TRIPLE AAA ============ -->
+  <section class="slide" data-part="Part 0 · Basics">
+    <div class="kicker r"><span class="dot"></span>Part 0<span class="sep"></span>Basics</div>
+    <h2 class="title r">The Triple <em>AAA</em></h2>
+    <div class="content">
+      <div class="aaa">
+        <div class="card r"><span class="big">A</span><span class="num">01</span>
+          <div class="ico lg acc" style="margin-top:14px"><i data-lucide="scan-face"></i></div>
+          <h3>Authentication</h3><div class="q">“Are you who you say you are?”</div>
+          <div class="chips"><span class="chip"><i data-lucide="lock"></i>know</span><span class="chip"><i data-lucide="smartphone"></i>have</span><span class="chip"><i data-lucide="fingerprint"></i>are</span><span class="chip acc">MFA</span></div></div>
+        <div class="card r"><span class="big">A</span><span class="num">02</span>
+          <div class="ico lg acc" style="margin-top:14px"><i data-lucide="key-square"></i></div>
+          <h3>Authorization</h3><div class="q">“What are you allowed to do?”</div>
+          <div class="chips"><span class="chip">read</span><span class="chip">write</span><span class="chip">delete</span><span class="chip acc">policies</span></div></div>
+        <div class="card r"><span class="big">A</span><span class="num">03</span>
+          <div class="ico lg acc" style="margin-top:14px"><i data-lucide="cctv"></i></div>
+          <h3>Accounting</h3><div class="q">“What exactly did you do?”</div>
+          <div class="chips"><span class="chip">forensics</span><span class="chip">compliance</span><span class="chip">billing</span><span class="chip acc">audit trail</span></div></div>
+        <div class="link" style="left:calc(33.33% - 22px - 7px)"><i data-lucide="chevron-right"></i></div>
+        <div class="link" style="left:calc(66.66% - 22px + 7px)"><i data-lucide="chevron-right"></i></div>
+      </div>
+      <div class="card metaphor r">
+        <div class="row"><div class="ico sm"><i data-lucide="door-open"></i></div>lets you through the door</div>
+        <div class="row"><div class="ico sm"><i data-lucide="key-round"></i></div>opens the right rooms</div>
+        <div class="row"><div class="ico sm"><i data-lucide="video"></i></div>records every step</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 · IAM ============ -->
+  <section class="slide" data-part="Part 0 · Basics">
+    <div class="kicker r"><span class="dot"></span>Part 0<span class="sep"></span>Basics</div>
+    <h2 class="title r">Identity &amp; Access Management <em>(IAM)</em></h2>
+    <div class="mantra r" style="margin-top:22px">
+      <span class="chip"><i data-lucide="check"></i>right people</span><span class="chip"><i data-lucide="check"></i>right access</span>
+      <span class="chip"><i data-lucide="check"></i>right resources</span><span class="chip"><i data-lucide="check"></i>right time</span><span class="chip"><i data-lucide="check"></i>right reasons</span>
+    </div>
+    <div class="iam">
+      <div class="card r"><div class="ico lg acc"><i data-lucide="refresh-ccw"></i></div><h3>Identity Lifecycle</h3><div class="q">birth → change → exit</div>
+        <div class="items"><span class="chip"><i data-lucide="user-plus"></i>Joiner</span><span class="chip"><i data-lucide="user-cog"></i>Mover</span><span class="chip"><i data-lucide="user-minus"></i>Leaver</span></div></div>
+      <div class="card r"><div class="ico lg acc"><i data-lucide="door-open"></i></div><h3>Access Management</h3><div class="q">secure &amp; convenient, in real time</div>
+        <div class="items"><span class="chip"><i data-lucide="log-in"></i>Single Sign-On</span><span class="chip"><i data-lucide="smartphone"></i>Multi-Factor Auth</span><span class="chip"><i data-lucide="handshake"></i>Federation</span></div></div>
+      <div class="card r"><div class="ico lg acc"><i data-lucide="clipboard-check"></i></div><h3>Governance · IGA</h3><div class="q">who has access to what, and why?</div>
+        <div class="items"><span class="chip"><i data-lucide="list-checks"></i>Access Reviews</span><span class="chip"><i data-lucide="split"></i>Segregation of Duties</span><span class="chip"><i data-lucide="file-search"></i>Audit</span></div></div>
+    </div>
+    <div class="card roof r"><i data-lucide="shield-check" style="color:var(--accent);width:26px;height:26px"></i><b>Identity is the new <em>perimeter</em></b></div>
+  </section>
+
+  <!-- ============ 08 · PART 1 ============ -->
+  <section class="slide" data-part="Part 1 · Lifecycle">
+    <div class="divider">
+      <div>
+        <div class="kicker r"><span class="dot"></span>Part</div>
+        <div class="pnum r">1</div>
+        <h2 class="ptitle r">The Lifecycle of Digital <em>Identity</em></h2>
+        <div class="plist">
+          <div class="r"><span class="n">01</span>What does JML (Joiner–Mover–Leaver) mean?</div>
+          <div class="r"><span class="n">02</span>Identity vs account vs group, and their lifecycles</div>
+          <div class="r"><span class="n">03</span>What could go wrong if not managed properly?</div>
+        </div>
+      </div>
+      <div class="card dg r"><div class="lbl">Part 1 · map</div><div class="mmd" data-diagram="p1"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 09 · JML ============ -->
+  <section class="slide" data-part="Part 1 · Lifecycle">
+    <div class="kicker r"><span class="dot"></span>Part 1<span class="sep"></span>The Lifecycle of Digital Identity</div>
+    <h2 class="title sm r">What does <em>JML</em> mean?</h2>
+    <div class="lead r">Joiner – Mover – Leaver: one employee, three moments.</div>
+    <div class="content" style="margin-top:20px">
+      <div class="tl">
+        <div class="card r"><div class="ms"><span class="pin"></span><span class="lbl">Day 1</span></div>
+          <div class="row" style="justify-content:space-between"><span class="letter">J</span><div class="ico lg acc"><i data-lucide="user-plus"></i></div></div>
+          <h3>Joiner</h3><div class="q">create &amp; provision</div>
+          <div class="steps"><span class="chip"><i data-lucide="fingerprint"></i>identity created</span><span class="chip"><i data-lucide="mail"></i>email + AD account</span><span class="chip"><i data-lucide="key-round"></i>baseline access</span></div></div>
+        <div class="card r"><div class="ms"><span class="pin"></span><span class="lbl">Year 1</span></div>
+          <div class="row" style="justify-content:space-between"><span class="letter">M</span><div class="ico lg acc"><i data-lucide="arrow-left-right"></i></div></div>
+          <h3>Mover</h3><div class="q">Marketing → Sales</div>
+          <div class="steps"><span class="chip ok"><i data-lucide="plus"></i>CRM access granted</span><span class="chip no"><i data-lucide="minus"></i>marketing data revoked</span><span class="chip"><i data-lucide="users"></i>groups updated</span></div></div>
+        <div class="card r"><div class="ms"><span class="pin"></span><span class="lbl">Exit day</span></div>
+          <div class="row" style="justify-content:space-between"><span class="letter">L</span><div class="ico lg acc"><i data-lucide="user-minus"></i></div></div>
+          <h3>Leaver</h3><div class="q">de-provision, instantly</div>
+          <div class="steps"><span class="chip"><i data-lucide="lock"></i>all accounts blocked</span><span class="chip"><i data-lucide="badge-dollar-sign"></i>licenses reclaimed</span><span class="chip"><i data-lucide="folder-output"></i>files → manager</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 09 · ARCHIVED vs DELETED ============ -->
+  <section class="slide" data-part="Part 1 · Lifecycle">
+    <div class="kicker r"><span class="dot"></span>Part 1<span class="sep"></span>The Lifecycle of Digital Identity</div>
+    <h2 class="title sm r">Archived <em>vs</em> Deleted Accounts</h2>
+    <div class="lead r">Why companies never delete the account right away?</div>
+    <div class="content" style="margin-top:22px">
+      <div class="avd">
+        <div class="card avd-t r">
+          <div class="hd"></div>
+          <div class="hd"><div class="ico acc"><i data-lucide="archive"></i></div><div><b>Archived</b><div class="q">a sealed file in the archive</div></div></div>
+          <div class="hd"><div class="ico noc"><i data-lucide="trash-2"></i></div><div><b>Deleted</b><div class="q">a file in the shredder</div></div></div>
+
+          <div class="rl"><i data-lucide="log-in"></i>Access</div>
+          <div class="c a"><b>Disabled</b><span>no login · tokens revoked</span></div>
+          <div class="c"><b>None</b><span>account no longer exists</span></div>
+
+          <div class="rl"><i data-lucide="file-text"></i>Data &amp; logs</div>
+          <div class="c a"><b>Kept</b><span>emails · files · audit trail · unique ID</span></div>
+          <div class="c"><b>Erased / anonymized</b><span>link to historical logs lost</span></div>
+
+          <div class="rl"><i data-lucide="badge-dollar-sign"></i>Licenses</div>
+          <div class="c a"><b>Costly ones reclaimed</b><span>data kept on a free / archive license</span></div>
+          <div class="c"><b>Fully released</b><span>nothing left to keep</span></div>
+
+          <div class="rl"><i data-lucide="calendar-clock"></i>When</div>
+          <div class="c a"><b>Right at Leaver</b><span>compliance · forensics · business continuity</span></div>
+          <div class="c"><b>After retention period</b><span>or GDPR “right to be forgotten”</span></div>
+        </div>
+        <div class="why">
+          <div class="lbl r">Why not delete right away?</div>
+          <div class="card r"><div class="ico lg acc"><i data-lucide="search"></i></div><div><b>Accounting &amp; Forensics</b><div class="q">“User ID 12345” must still lead to a person</div></div></div>
+          <div class="card r"><div class="ico lg acc"><i data-lucide="user-x"></i></div><div><b>No ID reuse</b><div class="q">a new Ivan Ivanov never inherits the old mailbox</div></div></div>
+          <div class="card r"><div class="ico lg acc"><i data-lucide="scale"></i></div><div><b>Legal retention</b><div class="chips" style="margin-top:8px"><span class="chip acc">ISO 27001</span><span class="chip acc">GDPR</span><span class="chip">kept for years</span></div></div></div>
+        </div>
+      </div>
+      <div class="card retl r">
+        <span class="chip"><i data-lucide="user-minus"></i>Leaver</span>
+        <div class="arrow"><i data-lucide="arrow-right"></i></div>
+        <span class="chip acc"><i data-lucide="archive"></i>disable &amp; archive</span>
+        <div class="span"><span>retention period · years</span></div>
+        <span class="chip no"><i data-lucide="trash-2"></i>delete</span>
+        <div class="arrow"><i data-lucide="arrow-right"></i></div>
+        <span class="chip ghost">gone for good</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10 · IDENTITY / ACCOUNT / GROUP ============ -->
+  <section class="slide" data-part="Part 1 · Lifecycle">
+    <div class="kicker r"><span class="dot"></span>Part 1<span class="sep"></span>The Lifecycle of Digital Identity</div>
+    <h2 class="title sm r">Identity · Account · <em>Group</em></h2>
+    <div class="lead r">What is the difference, and how does each have its own lifecycle?</div>
+    <div class="content" style="margin-top:28px">
+      <div class="iag">
+        <div class="card r">
+          <svg class="mini" viewBox="0 0 360 140">
+            <circle cx="180" cy="70" r="52" fill="none" stroke="#dfe1ff" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <circle cx="180" cy="70" r="34" fill="#eef0ff" stroke="#6d72ff" stroke-width="2"/>
+            <circle cx="180" cy="61" r="9" fill="none" stroke="#6d72ff" stroke-width="2"/>
+            <path d="M163 87c3-9 10-13 17-13s14 4 17 13" fill="none" stroke="#6d72ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="row"><div class="ico sm acc"><i data-lucide="user-round"></i></div><h3>Identity</h3></div>
+          <div class="q">the person · one per human</div>
+          <div class="ex">Ivan Ivanov · #1234</div>
+          <div class="chain"><span class="chip">born</span><span class="arrow"><i data-lucide="arrow-right"></i></span><span class="chip">rarely changes</span><span class="arrow"><i data-lucide="arrow-right"></i></span><span class="chip acc">retired</span></div>
+        </div>
+        <div class="card r">
+          <svg class="mini" viewBox="0 0 360 140">
+            <g stroke="#c9c9d2" stroke-width="1.5"><line x1="180" y1="70" x2="90" y2="32"/><line x1="180" y1="70" x2="270" y2="32"/><line x1="180" y1="70" x2="90" y2="108"/><line x1="180" y1="70" x2="270" y2="108"/></g>
+            <g fill="#fff" stroke="#b9b9c4" stroke-width="1.5"><rect x="58" y="17" width="64" height="30" rx="8"/><rect x="238" y="17" width="64" height="30" rx="8"/><rect x="58" y="93" width="64" height="30" rx="8"/><rect x="238" y="93" width="64" height="30" rx="8"/></g>
+            <g font-family="JetBrains Mono, monospace" font-size="11" fill="#5a5a63" text-anchor="middle"><text x="90" y="36">Windows</text><text x="270" y="36">Slack</text><text x="90" y="112">Salesforce</text><text x="270" y="112">Email</text></g>
+            <circle cx="180" cy="70" r="18" fill="#eef0ff" stroke="#6d72ff" stroke-width="2"/>
+          </svg>
+          <div class="row"><div class="ico sm acc"><i data-lucide="app-window"></i></div><h3>Account</h3></div>
+          <div class="q">identity inside one system</div>
+          <div class="ex">many accounts per identity</div>
+          <div class="chain"><span class="chip">created</span><span class="arrow"><i data-lucide="arrow-right"></i></span><span class="chip">suspended</span><span class="arrow"><i data-lucide="arrow-right"></i></span><span class="chip acc">closed</span></div>
+        </div>
+        <div class="card r">
+          <svg class="mini" viewBox="0 0 360 140">
+            <circle cx="180" cy="70" r="56" fill="#f6f6fb" stroke="#6d72ff" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <g fill="#fff" stroke="#9a9aa6" stroke-width="1.5"><circle cx="160" cy="48" r="11"/><circle cx="203" cy="51" r="11"/><circle cx="148" cy="88" r="11"/><circle cx="190" cy="94" r="11"/><circle cx="215" cy="80" r="7"/></g>
+            <g fill="none" stroke="#c9c9d2" stroke-width="1.5" stroke-dasharray="3 4"><circle cx="290" cy="36" r="11"/><path d="M262 44 L230 56"/></g>
+            <text x="292" y="68" font-family="JetBrains Mono, monospace" font-size="11" fill="#8a8a93" text-anchor="middle">joins</text>
+          </svg>
+          <div class="row"><div class="ico sm acc"><i data-lucide="users-round"></i></div><h3>Group</h3></div>
+          <div class="q">many identities, one set of rights</div>
+          <div class="ex">“Sales Department”</div>
+          <div class="chain"><span class="chip">created</span><span class="arrow"><i data-lucide="arrow-right"></i></span><span class="chip">members rotate</span><span class="arrow"><i data-lucide="arrow-right"></i></span><span class="chip acc">dissolved</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11 · WHAT COULD GO WRONG ============ -->
+  <section class="slide" data-part="Part 1 · Lifecycle">
+    <div class="kicker r"><span class="dot"></span>Part 1<span class="sep"></span>The Lifecycle of Digital Identity</div>
+    <h2 class="title sm r">What could go <em>wrong</em>?</h2>
+    <div class="lead r">…if these processes are not managed properly.</div>
+    <div class="content" style="margin-top:28px">
+      <div class="risks">
+        <div class="card r"><span class="chip no phase">mover fails</span><div class="ico lg noc"><i data-lucide="trending-up"></i></div>
+          <h3>Privilege Creep</h3><div class="q">rights snowball over the years</div>
+          <div class="viz"><svg viewBox="0 0 320 180">
+            <g fill="#e4e4ec"><rect x="50" y="118" width="40" height="26" rx="6"/><rect x="116" y="92" width="40" height="52" rx="6"/><rect x="182" y="62" width="40" height="82" rx="6"/></g>
+            <rect x="248" y="26" width="40" height="118" rx="6" fill="#f2cfc7"/>
+            <g font-family="JetBrains Mono, monospace" font-size="12" fill="#8a8a93" text-anchor="middle"><text x="70" y="164">Y1</text><text x="136" y="164">Y2</text><text x="202" y="164">Y3</text><text x="268" y="164">Y4</text></g></svg></div></div>
+        <div class="card r"><span class="chip no phase">leaver fails</span><div class="ico lg noc"><i data-lucide="ghost"></i></div>
+          <h3>Orphaned Accounts</h3><div class="q">active accounts, nobody behind them</div>
+          <div class="viz"><svg viewBox="0 0 320 180">
+            <g stroke="#e0a093" stroke-width="1.5" stroke-dasharray="4 4"><line x1="160" y1="80" x2="70" y2="40"/><line x1="160" y1="80" x2="250" y2="40"/><line x1="160" y1="80" x2="160" y2="140"/></g>
+            <g fill="#fff" stroke="#b9b9c4" stroke-width="1.5"><rect x="38" y="24" width="64" height="30" rx="8"/><rect x="218" y="24" width="64" height="30" rx="8"/><rect x="128" y="126" width="64" height="30" rx="8"/></g>
+            <g font-family="JetBrains Mono, monospace" font-size="11" fill="#5a5a63" text-anchor="middle"><text x="70" y="43">AD</text><text x="250" y="43">VPN</text><text x="160" y="145">SaaS</text></g>
+            <circle cx="160" cy="80" r="22" fill="#fdf3f1" stroke="#c45c4c" stroke-width="1.8" stroke-dasharray="4 3"/>
+            <text x="160" y="87" font-family="Bricolage Grotesque, sans-serif" font-size="20" font-weight="700" fill="#c45c4c" text-anchor="middle">?</text>
+          </svg></div></div>
+        <div class="card r"><span class="chip no phase">joiner + leaver fail</span><div class="ico lg noc"><i data-lucide="coins"></i></div>
+          <h3>Financial Leaks</h3><div class="q">idle licenses, idle new hires</div>
+          <div class="viz"><svg viewBox="0 0 320 180">
+            <g fill="#fff" stroke="#c9c9d2" stroke-width="1.5"><rect x="36" y="44" width="70" height="80" rx="12"/><rect x="125" y="44" width="70" height="80" rx="12"/></g>
+            <rect x="214" y="44" width="70" height="80" rx="12" fill="#fdf3f1" stroke="#e0a093" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <g font-family="JetBrains Mono, monospace" font-size="24" text-anchor="middle" font-weight="600"><text x="71" y="92" fill="#9a9aa6">$</text><text x="160" y="92" fill="#9a9aa6">$</text><text x="249" y="92" fill="#c45c4c">$</text></g>
+            <g font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle"><text x="115" y="152" fill="#8a8a93">in use</text><text x="249" y="152" fill="#c45c4c">ex-employee</text></g></svg></div></div>
+        <div class="card r"><span class="chip no phase">no audit trail</span><div class="ico lg noc"><i data-lucide="scale"></i></div>
+          <h3>Regulatory Fines</h3><div class="q">can’t prove who has access</div>
+          <div class="viz" style="gap:16px"><div class="col" style="align-items:center;gap:10px"><div class="ico lg"><i data-lucide="landmark"></i></div><span class="chip acc">GDPR</span></div><div class="col" style="align-items:center;gap:10px"><div class="ico lg"><i data-lucide="badge-check"></i></div><span class="chip acc">ISO 27001</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 12 · PART 2 ============ -->
+  <section class="slide" data-part="Part 2 · Sync">
+    <div class="divider">
+      <div>
+        <div class="kicker r"><span class="dot"></span>Part</div>
+        <div class="pnum r">2</div>
+        <h2 class="ptitle r">Keeping Systems in <em>Sync</em></h2>
+        <div class="plist">
+          <div class="r"><span class="n">01</span>What options are there to synchronize data between two systems?</div>
+          <div class="r"><span class="n">02</span>Which system should be the “source of truth”, and why?</div>
+          <div class="r"><span class="n">03</span>How does this relate to Joiner–Mover–Leaver?</div>
+        </div>
+      </div>
+      <div class="card dg r"><div class="lbl">Part 2 · map</div><div class="mmd" data-diagram="p2"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 13 · SYNC OPTIONS ============ -->
+  <section class="slide" data-part="Part 2 · Sync">
+    <div class="kicker r"><span class="dot"></span>Part 2<span class="sep"></span>Keeping Systems in Sync</div>
+    <h2 class="title sm r">Options to <em>synchronize</em> data</h2>
+    <div class="lead r">Two systems, each with its own data storage.</div>
+    <div class="content" style="margin-top:26px">
+      <div class="sync">
+        <div class="card r">
+          <svg class="topo" viewBox="0 0 260 150">
+            <g fill="#fff" stroke="#b9b9c4" stroke-width="1.5"><rect x="18" y="52" width="56" height="46" rx="10"/><rect x="186" y="52" width="56" height="46" rx="10"/></g>
+            <path d="M111 50h28l12 12v38h-40z" fill="#eef0ff" stroke="#6d72ff" stroke-width="1.5"/>
+            <g stroke="#a9a9b1" stroke-width="1.5" stroke-dasharray="4 4"><line x1="76" y1="75" x2="107" y2="75"/><line x1="155" y1="75" x2="184" y2="75"/></g>
+            <g font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle" fill="#5a5a63"><text x="46" y="79">A</text><text x="214" y="79">B</text><text x="131" y="88" fill="#3f43b8" font-weight="600">CSV</text><text x="130" y="128" fill="#8a8a93">every night</text></g></svg>
+          <span class="num">01</span><h3>Batch / CSV</h3>
+          <div class="pc2"><span class="chip ok"><i data-lucide="check"></i>simple to start</span><span class="chip no"><i data-lucide="x"></i>not real-time</span><span class="chip no"><i data-lucide="x"></i>fragile</span></div>
+        </div>
+        <div class="card r">
+          <svg class="topo" viewBox="0 0 260 150">
+            <g stroke="#d2a59b" stroke-width="1.3" fill="none">
+              <path d="M130 22 L177 56"/><path d="M130 22 L159 112"/><path d="M130 22 L101 112"/><path d="M130 22 L83 56"/><path d="M177 56 L159 112"/><path d="M177 56 Q130 70 101 112"/><path d="M177 56 L83 56"/><path d="M159 112 L101 112"/><path d="M159 112 Q120 90 83 56"/><path d="M101 112 L83 56"/></g>
+            <g fill="#fff" stroke="#9a9aa6" stroke-width="1.5"><circle cx="130" cy="22" r="10"/><circle cx="177" cy="56" r="10"/><circle cx="159" cy="112" r="10"/><circle cx="101" cy="112" r="10"/><circle cx="83" cy="56" r="10"/></g>
+            <text x="130" y="142" font-family="JetBrains Mono, monospace" font-size="11" fill="#c45c4c" text-anchor="middle">spaghetti</text></svg>
+          <span class="num">02</span><h3>Point-to-Point API</h3>
+          <div class="pc2"><span class="chip ok"><i data-lucide="check"></i>real-time webhooks</span><span class="chip no"><i data-lucide="x"></i>N × N connections</span><span class="chip no"><i data-lucide="x"></i>hard to maintain</span></div>
+        </div>
+        <div class="card r">
+          <svg class="topo" viewBox="0 0 260 150">
+            <g fill="#fff" stroke="#b9b9c4" stroke-width="1.5"><rect x="18" y="50" width="64" height="50" rx="10"/><rect x="178" y="50" width="64" height="50" rx="10"/></g>
+            <g stroke="#6d72ff" stroke-width="1.6" fill="none"><path d="M86 64 H174"/><path d="M174 86 H86"/><path d="M168 59 l6 5 -6 5"/><path d="M92 81 l-6 5 6 5"/></g>
+            <g font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle"><text x="50" y="79" fill="#5a5a63">IdP</text><text x="210" y="79" fill="#5a5a63">App</text><text x="130" y="56" fill="#3f43b8">POST /Users</text><text x="130" y="102" fill="#3f43b8">PATCH /Groups</text><text x="130" y="134" fill="#8a8a93">SCIM 2.0 · REST + JSON</text></g></svg>
+          <span class="num">03</span><h3>SCIM Standard</h3>
+          <div class="pc2"><span class="chip ok"><i data-lucide="check"></i>open standard</span><span class="chip ok"><i data-lucide="check"></i>cloud / SaaS ready</span><span class="chip ghost">app must support it</span></div>
+        </div>
+        <div class="card r best">
+          <svg class="topo" viewBox="0 0 260 150">
+            <g stroke="#c9cbf5" stroke-width="1.5"><line x1="130" y1="72" x2="190" y2="72"/><line x1="130" y1="72" x2="160" y2="122"/><line x1="130" y1="72" x2="100" y2="122"/><line x1="130" y1="72" x2="70" y2="72"/><line x1="130" y1="72" x2="100" y2="22"/><line x1="130" y1="72" x2="160" y2="22"/></g>
+            <g fill="#fff" stroke="#9a9aa6" stroke-width="1.5"><circle cx="190" cy="72" r="10"/><circle cx="160" cy="122" r="10"/><circle cx="100" cy="122" r="10"/><circle cx="70" cy="72" r="10"/><circle cx="100" cy="22" r="10"/><circle cx="160" cy="22" r="10"/></g>
+            <circle cx="130" cy="72" r="22" fill="#eef0ff" stroke="#6d72ff" stroke-width="2"/>
+            <text x="130" y="76" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#3f43b8" text-anchor="middle">IAM</text></svg>
+          <span class="num">04 · best practice</span><h3>Central IAM Hub</h3>
+          <div class="pc2"><span class="chip ok"><i data-lucide="check"></i>one place, many connectors</span><span class="chip ok"><i data-lucide="check"></i>automated provisioning</span><span class="chip ok"><i data-lucide="check"></i>scales</span></div>
+        </div>
+      </div>
+      <div class="maturity r"><span>fragile</span><div class="bar"></div><span style="color:var(--accent)">scalable</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 14 · SOURCE OF TRUTH ============ -->
+  <section class="slide" data-part="Part 2 · Sync">
+    <div class="kicker r"><span class="dot"></span>Part 2<span class="sep"></span>Keeping Systems in Sync</div>
+    <h2 class="title sm r">Which system is the source of <em>truth</em>?</h2>
+    <div class="content" style="margin-top:30px">
+      <div class="sot">
+        <div class="card hris r">
+          <span class="chip acc crown"><i data-lucide="crown"></i>single source of truth</span>
+          <div class="ico lg acc" style="margin-top:12px"><i data-lucide="database"></i></div>
+          <b class="big">HR</b>
+          <div class="lbl">Human Resources Information System</div>
+          <div class="chips" style="justify-content:center"><span class="chip">name</span><span class="chip">position</span><span class="chip">department</span><span class="chip">contract dates</span></div>
+          <div class="flowdown">
+            <div class="arrow"><i data-lucide="arrow-down"></i></div>
+            <span class="chip acc">IAM</span>
+            <div class="arrow"><i data-lucide="arrow-down"></i></div>
+            <div class="tier"><span class="chip">Active Directory</span><span class="chip">Email</span><span class="chip">CRM</span></div>
+          </div>
+        </div>
+        <div class="reasons">
+          <div class="card r"><div class="ico lg acc"><i data-lucide="file-signature"></i></div><div><b>Legal contract</b><div class="q">where a person officially joins or leaves</div></div></div>
+          <div class="card r"><div class="ico lg acc"><i data-lucide="calendar-clock"></i></div><div><b>Knows first</b><div class="q">“leaves in 30 days”, before IT does</div></div></div>
+          <div class="card r"><div class="ico lg acc"><i data-lucide="arrow-down-wide-narrow"></i></div><div><b>One-way data flow</b><div class="q">manual edits in AD get reverted</div></div></div>
+          <div class="note r"><i data-lucide="info"></i>Passwords &amp; MFA: AD / Entra ID is the source of truth.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 15 · RELATION TO JML ============ -->
+  <section class="slide" data-part="Part 2 · Sync">
+    <div class="kicker r"><span class="dot"></span>Part 2<span class="sep"></span>Keeping Systems in Sync</div>
+    <h2 class="title sm r">How does it relate to <em>JML</em>?</h2>
+    <div class="lead r">HR changes a field, IAM does the rest. No IT tickets.</div>
+    <div class="content" style="margin-top:26px">
+      <div class="jx">
+        <div class="card r"><span class="l">J</span>
+          <div class="ev"><span class="lbl">HR event</span><b>Ivan starts Monday</b></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="hub"><div class="ico acc"><i data-lucide="network"></i></div>IAM</div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="sys"><span class="chip ok"><i data-lucide="plus"></i>AD</span><span class="chip ok"><i data-lucide="plus"></i>Email</span><span class="chip ok"><i data-lucide="plus"></i>CRM</span></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="outc"><span class="chip acc"><i data-lucide="sparkles"></i>ready day 1</span></div></div>
+        <div class="card r"><span class="l">M</span>
+          <div class="ev"><span class="lbl">HR event</span><b>Promoted to Sales Director</b></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="hub"><div class="ico acc"><i data-lucide="network"></i></div>IAM</div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="sys"><span class="chip ok"><i data-lucide="arrow-up"></i>CRM director</span><span class="chip no"><i data-lucide="minus"></i>junior lists</span></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="outc"><span class="chip acc"><i data-lucide="shield-check"></i>no privilege creep</span></div></div>
+        <div class="card r"><span class="l">L</span>
+          <div class="ev"><span class="lbl">HR event</span><b>Status: Inactive</b></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="hub"><div class="ico acc"><i data-lucide="network"></i></div>IAM</div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="sys"><span class="chip no"><i data-lucide="lock"></i>AD</span><span class="chip no"><i data-lucide="lock"></i>Email</span><span class="chip no"><i data-lucide="lock"></i>CRM</span></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="outc"><span class="chip acc"><i data-lucide="zap"></i>locked in seconds</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 16 · PART 3 ============ -->
+  <section class="slide" data-part="Part 3 · Protect">
+    <div class="divider">
+      <div>
+        <div class="kicker r"><span class="dot"></span>Part</div>
+        <div class="pnum r">3</div>
+        <h2 class="ptitle r">Other Important Concepts &amp; Ways to <em>Protect</em></h2>
+        <div class="plist">
+          <div class="r"><span class="n">01</span>RBAC vs ABAC</div>
+          <div class="r"><span class="n">02</span>Modern Authentication: SSO &amp; MFA</div>
+          <div class="r"><span class="n">03</span>PIM vs PAM</div>
+          <div class="r"><span class="n">04</span>Zero Trust Architecture &amp; Conditional Access</div>
+          <div class="r"><span class="n">05</span>Principle of Least Privilege</div>
+          <div class="r"><span class="n">06</span>On-Premise vs Cloud</div>
+        </div>
+      </div>
+      <div class="card dg r"><div class="lbl">Part 3 · map</div><div class="mmd" data-diagram="p3"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 06 · RBAC vs ABAC ============ -->
+  <section class="slide" data-part="Part 3 · Protect">
+    <div class="kicker r"><span class="dot"></span>Part 3<span class="sep"></span>Ways to Protect</div>
+    <h2 class="title r">RBAC <em>vs</em> ABAC</h2>
+    <div class="content" style="margin-top:30px">
+      <div class="vs">
+        <div class="card r">
+          <div class="row" style="justify-content:space-between"><div><div class="acr">RBAC</div><div class="lbl" style="margin-top:8px">Role-Based Access Control</div></div><div class="q">a static badge</div></div>
+          <div class="flowbox">
+            <div class="fnode"><div class="ico"><i data-lucide="user"></i></div>User</div>
+            <div class="arrow"><i data-lucide="arrow-right"></i></div>
+            <div class="fnode"><div class="ico acc"><i data-lucide="briefcase"></i></div>Role<br>“Accountant”</div>
+            <div class="arrow"><i data-lucide="arrow-right"></i></div>
+            <div class="fnode"><div class="ico"><i data-lucide="key-round"></i></div>Permissions</div>
+          </div>
+          <div class="stat"><div><b>500</b><small>employees</small></div><div class="arrow"><i data-lucide="arrow-right"></i></div><div><b style="color:var(--bad)">800</b><small>roles</small></div><span class="chip no">role explosion</span></div>
+          <div class="pc"><span class="chip ok"><i data-lucide="check"></i>simple &amp; fast</span><span class="chip ok"><i data-lucide="check"></i>quick onboarding</span><span class="chip no"><i data-lucide="x"></i>no context</span><span class="chip no"><i data-lucide="x"></i>static</span></div>
+        </div>
+        <div class="card r">
+          <div class="row" style="justify-content:space-between"><div><div class="acr">ABAC</div><div class="lbl" style="margin-top:8px">Attribute-Based Access Control</div></div><div class="q">a smart guard</div></div>
+          <div class="flowbox" style="justify-content:space-between">
+            <div class="attrs"><span class="chip"><i data-lucide="user"></i>subject</span><span class="chip"><i data-lucide="file-text"></i>resource</span><span class="chip"><i data-lucide="pencil"></i>action</span><span class="chip"><i data-lucide="globe"></i>environment</span></div>
+            <div class="arrow"><i data-lucide="arrow-right"></i></div>
+            <div class="fnode"><div class="ico acc"><i data-lucide="cpu"></i></div>Policy</div>
+            <div class="arrow"><i data-lucide="arrow-right"></i></div>
+            <div class="decision"><span class="chip ok"><i data-lucide="check"></i>allow</span><span class="chip no"><i data-lucide="x"></i>deny</span></div>
+          </div>
+          <div class="code"><span class="k">ALLOW</span> edit <span class="k">ON</span> finance_report_Q3
+<span class="k">IF</span>  role = Accountant  <span class="k">AND</span> time ∈ 09:00–17:00
+    <span class="k">AND</span> device = managed ✓</div>
+          <div class="pc"><span class="chip ok"><i data-lucide="check"></i>context-aware</span><span class="chip ok"><i data-lucide="check"></i>Zero Trust ready</span><span class="chip no"><i data-lucide="x"></i>complex design</span><span class="chip no"><i data-lucide="x"></i>needs clean metadata</span></div>
+        </div>
+        <div class="vs-badge">vs</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 17 · SSO & MFA ============ -->
+  <section class="slide" data-part="Part 3 · Protect">
+    <div class="kicker r"><span class="dot"></span>Part 3<span class="sep"></span>Ways to Protect</div>
+    <h2 class="title sm r">Modern Authentication: <em>SSO</em> <span class="amp">&amp;</span> <em>MFA</em></h2>
+    <div class="lead r">Single Sign-On &amp; Multi-Factor Authentication: one strong login, many apps.</div>
+    <div class="content" style="margin-top:26px">
+      <div class="auth">
+        <div class="card r" style="display:flex;flex-direction:column;padding:22px 26px">
+          <div class="lbl">Single Sign-On</div>
+          <svg viewBox="0 0 640 390" style="width:100%;flex:1">
+            <defs><linearGradient id="tk" x1="0" x2="1"><stop offset="0" stop-color="#6d72ff"/><stop offset="1" stop-color="#45aee0"/></linearGradient></defs>
+            <g fill="none" stroke="#c9cbf5" stroke-width="1.8">
+              <path d="M370 195 C430 195 430 45 500 45"/><path d="M370 195 C430 195 430 120 500 120"/><path d="M370 195 H500"/><path d="M370 195 C430 195 430 270 500 270"/><path d="M370 195 C430 195 430 345 500 345"/></g>
+            <line x1="102" y1="195" x2="210" y2="195" stroke="url(#tk)" stroke-width="2.5"/>
+            <circle cx="66" cy="195" r="36" fill="#fff" stroke="#b9b9c4" stroke-width="1.5"/>
+            <circle cx="66" cy="184" r="10" fill="none" stroke="#3b3b43" stroke-width="2"/><path d="M48 214c4-10 10-14 18-14s14 4 18 14" fill="none" stroke="#3b3b43" stroke-width="2" stroke-linecap="round"/>
+            <rect x="210" y="145" width="160" height="100" rx="20" fill="#eef0ff" stroke="#6d72ff" stroke-width="2"/>
+            <text x="290" y="190" font-family="Bricolage Grotesque, sans-serif" font-weight="700" text-anchor="middle" font-size="26" fill="#141416">IdP</text>
+            <g font-family="JetBrains Mono, monospace" text-anchor="middle"><text x="290" y="218" font-size="12" fill="#5a5a63">Entra ID · Okta</text><text x="156" y="180" font-size="12" fill="#3f43b8">1× login + MFA</text><text x="66" y="258" font-size="12" fill="#5a5a63">user</text><text x="440" y="186" font-size="11" fill="#6d72ff">token</text></g>
+            <g fill="#fff" stroke="#b9b9c4" stroke-width="1.5"><rect x="500" y="25" width="120" height="40" rx="12"/><rect x="500" y="100" width="120" height="40" rx="12"/><rect x="500" y="175" width="120" height="40" rx="12"/><rect x="500" y="250" width="120" height="40" rx="12"/><rect x="500" y="325" width="120" height="40" rx="12"/></g>
+            <g font-family="JetBrains Mono, monospace" font-size="13" fill="#3b3b43" text-anchor="middle"><text x="560" y="50">Email</text><text x="560" y="125">CRM</text><text x="560" y="200">HR portal</text><text x="560" y="275">Files</text><text x="560" y="350">SaaS app</text></g>
+          </svg>
+        </div>
+        <div class="col" style="gap:12px">
+          <div class="lbl r">Protocols</div>
+          <div class="card proto r"><b>SAML</b><div class="chips"><span class="chip">XML</span><span class="chip">enterprise web apps</span></div></div>
+          <div class="card proto r"><b>OAuth 2.0</b><div class="chips"><span class="chip acc">authorization</span><span class="chip">delegated access</span></div></div>
+          <div class="card proto r"><b>OIDC</b><div class="chips"><span class="chip acc">authentication</span><span class="chip">“Log in with…”</span></div></div>
+          <div class="lbl r" style="margin-top:10px">MFA factors</div>
+          <div class="factors">
+            <div class="card r"><div class="ico sm acc"><i data-lucide="lock-keyhole"></i></div><span class="q">something you know</span></div>
+            <div class="card r"><div class="ico sm acc"><i data-lucide="smartphone"></i></div><span class="q">something you have</span></div>
+            <div class="card r"><div class="ico sm acc"><i data-lucide="fingerprint"></i></div><span class="q">something you are</span></div>
+            <div class="card r"><div class="ico sm acc"><i data-lucide="map-pin"></i></div><span class="q">somewhere you are</span></div>
+            <div class="card r"><div class="ico sm acc"><i data-lucide="activity"></i></div><span class="q">something you do</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 18 · PIM vs PAM ============ -->
+  <section class="slide" data-part="Part 3 · Protect">
+    <div class="kicker r"><span class="dot"></span>Part 3<span class="sep"></span>Ways to Protect</div>
+    <h2 class="title sm r">PIM <em>vs</em> PAM</h2>
+    <div class="lead r">Privileged Identity Management vs Privileged Access Management</div>
+    <div class="content" style="margin-top:24px">
+      <div class="pp">
+        <div class="card r">
+          <div class="row" style="justify-content:space-between"><div><div class="acr" style="font-size:40px">PIM</div><div class="lbl" style="margin-top:6px">Privileged Identity Management</div></div><span class="chip acc">Azure · Entra ID roles</span></div>
+          <div class="feat">
+            <div class="f"><div class="ico acc"><i data-lucide="timer"></i></div>just-in-time activation</div>
+            <div class="f"><div class="ico acc"><i data-lucide="shield-check"></i></div>MFA + reason + approval</div>
+            <div class="f"><div class="ico acc"><i data-lucide="hourglass"></i></div>time-bound · auto-revoke</div>
+          </div>
+        </div>
+        <div class="card r">
+          <div class="row" style="justify-content:space-between"><div><div class="acr" style="font-size:40px">PAM</div><div class="lbl" style="margin-top:6px">Privileged Access Management</div></div><span class="chip">root · domain admin · servers</span></div>
+          <div class="feat">
+            <div class="f"><div class="ico acc"><i data-lucide="vault"></i></div>password vault</div>
+            <div class="f"><div class="ico acc"><i data-lucide="refresh-cw"></i></div>auto-rotated passwords</div>
+            <div class="f"><div class="ico acc"><i data-lucide="video"></i></div>session recording</div>
+          </div>
+        </div>
+      </div>
+      <div class="card jit r">
+        <svg viewBox="0 0 1340 200" preserveAspectRatio="xMidYMid meet">
+          <g font-family="JetBrains Mono, monospace" font-size="13">
+            <line x1="120" y1="58" x2="1320" y2="58" stroke="#e0a093" stroke-width="1.5" stroke-dasharray="6 6"/>
+            <text x="0" y="62" fill="#c45c4c">standing</text>
+            <text x="1320" y="46" fill="#c45c4c" text-anchor="end">old way: admin 24/7/365</text>
+            <path d="M560 150 V58 H960 V150 Z" fill="#eef0ff"/>
+            <path d="M120 150 H560 V58 H960 V150 H1320" fill="none" stroke="#6d72ff" stroke-width="3" stroke-linejoin="round"/>
+            <text x="0" y="154" fill="#3f43b8">zero</text>
+            <text x="760" y="110" fill="#3f43b8" text-anchor="middle" font-size="15" font-weight="600">admin rights · 2 h</text>
+            <g fill="#fff" stroke="#6d72ff" stroke-width="2"><circle cx="300" cy="150" r="7"/><circle cx="400" cy="150" r="7"/><circle cx="500" cy="150" r="7"/><circle cx="560" cy="104" r="7"/><circle cx="960" cy="104" r="7"/></g>
+            <g fill="#3b3b43" text-anchor="middle"><text x="300" y="185">request</text><text x="400" y="185">MFA</text><text x="500" y="185">ticket #445</text><text x="600" y="185" text-anchor="start">activated</text><text x="960" y="185">auto-revoke</text></g>
+            <text x="1140" y="140" fill="#3d9a6a" text-anchor="middle" font-weight="600">Zero Standing Privileges</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 19 · ZERO TRUST & CONDITIONAL ACCESS ============ -->
+  <section class="slide" data-part="Part 3 · Protect">
+    <div class="kicker r"><span class="dot"></span>Part 3<span class="sep"></span>Ways to Protect</div>
+    <h2 class="title sm r">Zero Trust Architecture &amp; <em>Conditional Access</em></h2>
+    <div class="content" style="margin-top:30px">
+      <div class="zt">
+        <div class="then-now">
+          <div class="card r"><div class="row"><div class="ico noc"><i data-lucide="castle"></i></div><span class="lbl">Perimeter security</span></div><div class="q">“Logged in at the office? Trusted all day.”</div><span class="chip no" style="align-self:flex-start"><i data-lucide="x"></i>verify once</span></div>
+          <div class="card r"><div class="row"><div class="ico okc"><i data-lucide="shield-check"></i></div><span class="lbl">Zero Trust</span></div><div class="q">“Never trust, always verify.”</div><span class="chip ok" style="align-self:flex-start"><i data-lucide="check"></i>every click · every file</span></div>
+        </div>
+        <div class="card ca r">
+          <div class="ca-head"><span class="lbl">Signals</span><span class="lbl">Conditional Access</span><span class="lbl">Decision</span></div>
+          <div class="sig"><span class="chip"><i data-lucide="user-check"></i>user + MFA</span><span class="chip"><i data-lucide="laptop"></i>device health</span><span class="chip"><i data-lucide="map-pin"></i>location · IP</span><span class="chip"><i data-lucide="activity"></i>behaviour · risk</span></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="engine"><i data-lucide="brain-circuit"></i><b>policy<br>engine</b></div>
+          <div class="arrow"><i data-lucide="arrow-right"></i></div>
+          <div class="out"><span class="chip ok"><i data-lucide="check"></i>allow</span><span class="chip acc"><i data-lucide="smartphone"></i>require MFA</span><span class="chip no"><i data-lucide="ban"></i>block</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 20 · PRINCIPLE OF LEAST PRIVILEGE ============ -->
+  <section class="slide" data-part="Part 3 · Protect">
+    <div class="kicker r"><span class="dot"></span>Part 3<span class="sep"></span>Ways to Protect</div>
+    <h2 class="title sm r">Principle of Least <em>Privilege</em></h2>
+    <div class="content" style="margin-top:10px">
+      <div class="polp">
+        <svg class="target r" viewBox="0 0 520 520">
+          <circle cx="260" cy="260" r="240" fill="none" stroke="#d2d2d9" stroke-width="1.5" stroke-dasharray="6 7"/>
+          <circle cx="260" cy="260" r="170" fill="rgba(255,255,255,.5)" stroke="#e4e4e9" stroke-width="1.5"/>
+          <circle cx="260" cy="260" r="80" fill="#eef0ff" stroke="#6d72ff" stroke-width="3"/>
+          <circle cx="260" cy="260" r="8" fill="#6d72ff"/>
+          <g font-family="JetBrains Mono, monospace" font-size="16" text-anchor="middle"><text x="260" y="50" fill="#a9a9b1">all possible rights</text><text x="260" y="122" fill="#8a8a93">what the role could have</text><text x="260" y="370" fill="#3f43b8" font-weight="600">exactly what the task needs</text></g>
+        </svg>
+        <div class="right">
+          <div class="big-q r">Minimum rights,<br>for minimum time.<br>Nothing more.</div>
+          <div class="chips r"><span class="chip">users</span><span class="chip">programs</span><span class="chip">processes</span></div>
+          <div class="lbl r" style="margin-top:12px">How we enforce it</div>
+          <div class="howto">
+            <div class="card r"><div class="ico sm acc"><i data-lucide="sliders-horizontal"></i></div><b>RBAC / ABAC</b></div>
+            <div class="card r"><div class="ico sm acc"><i data-lucide="timer"></i></div><b>PIM · just-in-time</b></div>
+            <div class="card r"><div class="ico sm acc"><i data-lucide="list-checks"></i></div><b>Access reviews</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 21 · ON-PREMISE vs CLOUD ============ -->
+  <section class="slide" data-part="Part 3 · Protect">
+    <div class="kicker r"><span class="dot"></span>Part 3<span class="sep"></span>Ways to Protect</div>
+    <h2 class="title sm r">On-Premise <em>vs</em> Cloud</h2>
+    <div class="content" style="margin-top:28px">
+      <div class="op2">
+        <div class="card r">
+          <div class="row"><div class="ico acc"><i data-lucide="building-2"></i></div><div><h3>Active Directory</h3><div class="lbl" style="margin-top:6px">on-premise · legacy</div></div></div>
+          <svg class="scene" viewBox="0 0 460 220">
+            <rect x="60" y="30" width="250" height="160" rx="22" fill="#f6f6fb" stroke="#9a9aa6" stroke-width="3"/>
+            <text x="185" y="22" font-family="JetBrains Mono, monospace" font-size="11" fill="#8a8a93" text-anchor="middle">firewall = perimeter</text>
+            <g fill="#fff" stroke="#b9b9c4" stroke-width="1.5"><rect x="90" y="60" width="54" height="36" rx="8"/><rect x="158" y="60" width="54" height="36" rx="8"/><rect x="226" y="60" width="54" height="36" rx="8"/></g>
+            <g fill="#fff" stroke="#9a9aa6" stroke-width="1.5"><circle cx="117" cy="145" r="12"/><circle cx="185" cy="145" r="12"/><circle cx="253" cy="145" r="12"/></g>
+            <g stroke="#d2d2d9" stroke-width="1.3"><line x1="117" y1="133" x2="117" y2="96"/><line x1="185" y1="133" x2="185" y2="96"/><line x1="253" y1="133" x2="253" y2="96"/></g>
+            <circle cx="400" cy="110" r="14" fill="#fff" stroke="#9a9aa6" stroke-width="1.5"/>
+            <line x1="384" y1="110" x2="318" y2="110" stroke="#e0a093" stroke-width="1.6" stroke-dasharray="5 5"/>
+            <g stroke="#c45c4c" stroke-width="2.2" stroke-linecap="round"><line x1="342" y1="100" x2="356" y2="114"/><line x1="356" y1="100" x2="342" y2="114"/></g>
+            <text x="400" y="146" font-family="JetBrains Mono, monospace" font-size="11" fill="#8a8a93" text-anchor="middle">remote</text>
+          </svg>
+          <div class="chips"><span class="chip">Kerberos</span><span class="chip">NTLM</span><span class="chip">LDAP</span><span class="chip ghost">local network</span></div>
+        </div>
+        <div class="bridge r"><div class="line"></div><span class="chip acc">hybrid sync</span><span class="lbl">Entra Connect</span><div class="line"></div></div>
+        <div class="card r">
+          <div class="row"><div class="ico acc"><i data-lucide="cloud"></i></div><div><h3>Cloud IdP</h3><div class="lbl" style="margin-top:6px">Entra ID · Okta · Ping</div></div></div>
+          <svg class="scene" viewBox="0 0 460 220">
+            <g stroke="#c9cbf5" stroke-width="1.6"><line x1="230" y1="110" x2="90" y2="50"/><line x1="230" y1="110" x2="90" y2="170"/><line x1="230" y1="110" x2="370" y2="50"/><line x1="230" y1="110" x2="370" y2="170"/><line x1="230" y1="110" x2="230" y2="28"/></g>
+            <g fill="#fff" stroke="#9a9aa6" stroke-width="1.5"><rect x="56" y="34" width="68" height="32" rx="9"/><rect x="56" y="154" width="68" height="32" rx="9"/><rect x="336" y="34" width="68" height="32" rx="9"/><rect x="336" y="154" width="68" height="32" rx="9"/><rect x="196" y="10" width="68" height="28" rx="9"/></g>
+            <g font-family="JetBrains Mono, monospace" font-size="11" fill="#5a5a63" text-anchor="middle"><text x="90" y="54">home</text><text x="90" y="174">phone</text><text x="370" y="54">SaaS</text><text x="370" y="174">café</text><text x="230" y="28">office</text></g>
+            <circle cx="230" cy="118" r="34" fill="#eef0ff" stroke="#6d72ff" stroke-width="2.5"/>
+            <text x="230" y="123" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#3f43b8" text-anchor="middle">identity</text>
+            <text x="230" y="176" font-family="JetBrains Mono, monospace" font-size="11" fill="#8a8a93" text-anchor="middle">= the new perimeter</text>
+          </svg>
+          <div class="chips"><span class="chip acc">SAML</span><span class="chip acc">OIDC</span><span class="chip acc">OAuth 2.0</span><span class="chip ghost">anywhere</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 21 · SUMMARY ============ -->
+  <section class="slide" data-part="Summary">
+    <div class="kicker r"><span class="dot"></span>Summary</div>
+    <h2 class="title r">Key <em>Takeaways</em></h2>
+    <div class="content" style="margin-top:30px">
+      <div class="sum">
+        <div class="card r hl"><div class="top"><div class="ico acc"><i data-lucide="fingerprint"></i></div><span class="num">01</span></div>
+          <b>Identity is the new <em>perimeter</em></b><div class="sub">in modern &amp; cloud security</div></div>
+        <div class="card r"><div class="top"><div class="ico acc"><i data-lucide="database"></i></div><span class="num">02</span></div>
+          <b>HR is the source of <em>truth</em></b></div>
+        <div class="card r"><div class="top"><div class="ico acc"><i data-lucide="refresh-ccw"></i></div><span class="num">03</span></div>
+          <b>JML automation prevents <em>breaches</em></b><div class="sub">Joiner · Mover · Leaver</div></div>
+        <div class="card r"><div class="top"><div class="ico acc"><i data-lucide="crosshair"></i></div><span class="num">04</span></div>
+          <b>PoLP is <em>mandatory</em></b><div class="sub">Principle of Least Privilege</div></div>
+        <div class="card r"><div class="top"><div class="ico acc"><i data-lucide="shield-check"></i></div><span class="num">05</span></div>
+          <b>AAA: access, rights &amp; a full <em>audit trail</em></b><div class="sub">Authentication · Authorization · Accounting</div></div>
+        <div class="card r"><div class="top"><div class="ico acc"><i data-lucide="brain-circuit"></i></div><span class="num">06</span></div>
+          <b>ABAC &amp; Conditional Access add context to <em>Zero Trust</em></b><div class="sub">Attribute-Based Access Control</div></div>
+        <div class="card r wide"><div class="top"><div class="ico acc"><i data-lucide="timer"></i></div><span class="num">07</span></div>
+          <b>JIT via PIM &amp; PAM eliminates <em>standing privileges</em></b><div class="sub">Just-In-Time Access · Privileged Identity Management · Privileged Access Management</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 22 · Q&A ============ -->
+  <section class="slide" data-part="Q&amp;A">
+    <div class="qa">
+      <div>
+        <div class="kicker r"><span class="dot"></span>Thank you</div>
+        <div class="qa-title r" style="margin-top:24px">Questions<span class="qa-amp"><span class="amp">&amp;</span> <em>Answers</em></span></div>
+      </div>
+      <div>
+        <div class="lbl r" style="margin-bottom:14px">Resources</div>
+        <div class="resl">
+          <div class="card r"><div class="ico acc"><i data-lucide="book-open"></i></div><b>CompTIA Cybersecurity+ Notes</b></div>
+          <div class="card r"><div class="ico acc"><i data-lucide="sparkles"></i></div><b>AI Research</b></div>
+          <div class="card r"><div class="ico acc"><i data-lucide="youtube"></i></div><b>YouTube Videos</b></div>
+          <div class="card r"><div class="ico acc"><i data-lucide="presentation"></i></div><b>Claude Cowork (Presentation)</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
